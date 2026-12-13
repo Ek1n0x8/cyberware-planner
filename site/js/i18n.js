@@ -150,9 +150,24 @@ Object.assign(STRINGS, EXTRA_STRINGS);
 export const LANGUAGES = Object.keys(LANG_NAMES);
 export { LANG_NAMES };
 
-// Français par défaut ; la langue choisie est mémorisée
-let lang = 'fr';
-try { const l = localStorage.getItem('lang'); if (l && STRINGS[l]) lang = l; } catch { /* stockage indisponible */ }
+// Langue du visiteur : celle qu'il a choisie, sinon la première langue de son navigateur
+// disponible sur le site (« pt-BR » → « pt »), sinon l'anglais
+export function detectLang(prefs) {
+  for (const p of prefs || []) {
+    const l = String(p).toLowerCase().split('-')[0];
+    if (Object.hasOwn(STRINGS, l)) return l;
+  }
+  return 'en';
+}
+function savedLang() {
+  try {
+    const l = localStorage.getItem('lang');
+    // L'ancienne version enregistrait « fr » sans que le visiteur ait choisi : ce « fr » ne compte que si langChosen est là
+    if (l && Object.hasOwn(STRINGS, l) && (l !== 'fr' || localStorage.getItem('langChosen'))) return l;
+  } catch { /* stockage indisponible */ }
+  return null;
+}
+let lang = savedLang() || detectLang(globalThis.navigator?.languages?.length ? navigator.languages : [globalThis.navigator?.language]);
 
 // Textes du jeu des langues autres que FR / EN : site/data/lang/<langue>.json, indexés par le champ « i »
 const gameTexts = {};
@@ -162,9 +177,10 @@ export async function loadLangTexts(l) {
 }
 
 export const getLang = () => lang;
-export function setLang(l) {
-  lang = STRINGS[l] ? l : 'fr';
-  try { localStorage.setItem('lang', lang); } catch { /* ignoré */ }
+// chosen : choix fait par le visiteur dans les options (mémorisé)
+export function setLang(l, chosen = false) {
+  lang = STRINGS[l] ? l : 'en';
+  if (chosen) try { localStorage.setItem('lang', lang); localStorage.setItem('langChosen', '1'); } catch { /* ignoré */ }
   document.documentElement.lang = lang;
 }
 export function t(key, ...args) {

@@ -1043,7 +1043,7 @@ function renderOptions() {
       h('h3', { text: t('optLanguage') }),
       h('div', { class: 'lang-grid', role: 'radiogroup', 'aria-label': t('optLanguage') },
         LANGUAGES.map((l) => h('button', { type: 'button', role: 'radio', lang: l, 'aria-checked': String(getLang() === l), text: LANG_NAMES[l],
-          onclick: async () => { if (getLang() === l) return; await loadLangTexts(l); setLang(l); play('ui_menu_onpress'); renderAll(); } }))),
+          onclick: async () => { if (getLang() === l) return; await loadLangTexts(l); setLang(l, true); play('ui_menu_onpress'); renderAll(); } }))),
       h('p', { class: 'hint', text: t('optLanguageHint') })),
     h('section', { class: 'opt-group' },
       h('h3', { text: t('optSound') }),
