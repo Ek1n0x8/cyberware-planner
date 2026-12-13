@@ -393,7 +393,8 @@ table.tiers td.fx { font-family: var(--font); color: var(--text); text-align: le
 .prose p, .prose li { color: #c8d2de; }
 .prose a { color: var(--cyan); }
 .legal { border-top: 1px solid var(--line); padding: 12px 16px; text-align: center; color: var(--muted); font-size: 13px; }
-.legal p { margin: 2px 0; }
+.legal p { margin: 2px auto; max-width: 900px; }
+html:not([lang="fr"]) .intro-en { display: none; } /* présentation anglaise : seulement sur la version française (langue par défaut) */
 #toast {
   position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--cyan); color: #000;
   padding: 8px 16px; font-weight: 700; opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 50; max-width: calc(100vw - 32px);

@@ -175,7 +175,7 @@ function setGender(v) {
 // ---------------------------------------------------------------- textes statiques
 function applyStaticTexts() {
   document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = t(el.dataset.t); });
-  document.title = t('title');
+  document.title = t('pageTitle');
   renderTabs();
   $('#data-date').textContent = `(${new Date(game.meta.gameExeModified).toLocaleDateString(NUM_LOCALE[getLang()] || 'en-US')})`;
 }
