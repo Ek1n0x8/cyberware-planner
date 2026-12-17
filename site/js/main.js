@@ -1174,7 +1174,7 @@ function openShareDialog() {
   const dlg = $('#share');
   const url = location.href;
   const text = t('shareText');
-  // Logo du réseau (assets/share/<nom>.png) ; WhatsApp et « Autres » : pastille dessinée en CSS
+  // Logo du réseau (assets/share/<nom>.png) ; « Autres » : pastille dessinée en CSS
   const logo = (icon) => (['reddit', 'x', 'facebook', 'discord', 'instagram', 'snapchat'].includes(icon)
     ? h('img', { class: `share-ico logo ${icon}`, src: `assets/share/${icon}.png`, alt: '' })
     : h('span', { class: `share-ico ${icon}`, 'aria-hidden': 'true' }));
@@ -1190,7 +1190,6 @@ function openShareDialog() {
     h('div', { class: 'share-grid' },
       net('reddit', 'Reddit', `https://www.reddit.com/submit?url=${encodeURIComponent(url)}&title=${encodeURIComponent(text)}`),
       net('x', 'X', `https://x.com/intent/post?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`),
-      net('whatsapp', 'WhatsApp', `https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}`),
       net('facebook', 'Facebook', `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`),
       net('snapchat', 'Snapchat', `https://www.snapchat.com/share?link=${encodeURIComponent(url)}`),
       net('discord', t('shareDiscord'), 'https://discord.com/channels/@me', true),

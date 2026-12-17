@@ -786,7 +786,6 @@ dialog.share-box::backdrop { background: rgba(0, 0, 0, .6); }
 .share-ico { width: 20px; height: 20px; border-radius: 4px; display: inline-grid; place-items: center; color: #fff; font: 700 12px var(--font); }
 .share-ico.reddit { background: #ff4500; } .share-ico.reddit::before { content: 'r'; }
 .share-ico.x { background: #000; border: 1px solid #555; } .share-ico.x::before { content: 'X'; }
-.share-ico.whatsapp { background: #25d366; } .share-ico.whatsapp::before { content: 'W'; }
 .share-ico.facebook { background: #1877f2; } .share-ico.facebook::before { content: 'f'; }
 .share-ico.discord { background: #5865f2; } .share-ico.discord::before { content: 'D'; }
 .share-ico.more { background: #444; } .share-ico.more::before { content: '…'; }
