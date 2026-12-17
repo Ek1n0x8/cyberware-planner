@@ -320,7 +320,7 @@ const MORE = {
     optTextSize: 'Tamaño del texto', sizeS: 'Pequeño', sizeM: 'Normal', sizeL: 'Grande',
     optReduceMotion: 'Reducir animaciones', optReduceMotionHint: 'Desactiva vídeos, parpadeos y transiciones.',
     loading: 'Inicializando', loadingData: 'Cargando implantes…',
-    shareTitle: 'Compartir el build', shareCopy: 'Copiar enlace', shareDiscord: 'Discord (copiar)', shareMore: 'Más…', shareText: 'Mi build de ciberware de Cyberpunk 2077',
+    shareTitle: 'Compartir el build', shareCopy: 'Copiar enlace', shareDiscord: 'Discord', shareMore: 'Más…', shareText: 'Mi build de ciberware de Cyberpunk 2077',
     officialPlanner: 'Para planificar atributos, habilidades y ventajas, usa el planificador oficial de CD PROJEKT RED:', officialPlannerLink: 'Build Planner en cyberpunk.net',
   },
   pt: {
@@ -332,7 +332,7 @@ const MORE = {
     optTextSize: 'Tamanho do texto', sizeS: 'Pequeno', sizeM: 'Normal', sizeL: 'Grande',
     optReduceMotion: 'Reduzir animações', optReduceMotionHint: 'Desliga vídeos, piscadas e transições.',
     loading: 'Inicializando', loadingData: 'Carregando implantes…',
-    shareTitle: 'Compartilhar a build', shareCopy: 'Copiar link', shareDiscord: 'Discord (copiar)', shareMore: 'Mais…', shareText: 'Minha build de cyberware de Cyberpunk 2077',
+    shareTitle: 'Compartilhar a build', shareCopy: 'Copiar link', shareDiscord: 'Discord', shareMore: 'Mais…', shareText: 'Minha build de cyberware de Cyberpunk 2077',
     officialPlanner: 'Para planejar atributos, habilidades e vantagens, use o planejador oficial da CD PROJEKT RED:', officialPlannerLink: 'Build Planner em cyberpunk.net',
   },
   de: {
@@ -344,7 +344,7 @@ const MORE = {
     optTextSize: 'Textgröße', sizeS: 'Klein', sizeM: 'Normal', sizeL: 'Groß',
     optReduceMotion: 'Animationen reduzieren', optReduceMotionHint: 'Schaltet Videos, Blinken und Übergänge ab.',
     loading: 'Initialisierung', loadingData: 'Implantate werden geladen …',
-    shareTitle: 'Build teilen', shareCopy: 'Link kopieren', shareDiscord: 'Discord (kopieren)', shareMore: 'Mehr …', shareText: 'Mein Cyberware-Build für Cyberpunk 2077',
+    shareTitle: 'Build teilen', shareCopy: 'Link kopieren', shareDiscord: 'Discord', shareMore: 'Mehr …', shareText: 'Mein Cyberware-Build für Cyberpunk 2077',
     officialPlanner: 'Für Attribute, Fertigkeiten und Perks nutze den offiziellen Planer von CD PROJEKT RED:', officialPlannerLink: 'Build Planner auf cyberpunk.net',
   },
   it: {
@@ -356,7 +356,7 @@ const MORE = {
     optTextSize: 'Dimensione del testo', sizeS: 'Piccolo', sizeM: 'Normale', sizeL: 'Grande',
     optReduceMotion: 'Riduci le animazioni', optReduceMotionHint: 'Disattiva video, lampeggi e transizioni.',
     loading: 'Inizializzazione', loadingData: 'Caricamento degli impianti…',
-    shareTitle: 'Condividi la build', shareCopy: 'Copia link', shareDiscord: 'Discord (copia)', shareMore: 'Altro…', shareText: 'La mia build di cyberware per Cyberpunk 2077',
+    shareTitle: 'Condividi la build', shareCopy: 'Copia link', shareDiscord: 'Discord', shareMore: 'Altro…', shareText: 'La mia build di cyberware per Cyberpunk 2077',
     officialPlanner: 'Per pianificare attributi, abilità e talenti, usa il pianificatore ufficiale di CD PROJEKT RED:', officialPlannerLink: 'Build Planner su cyberpunk.net',
   },
   pl: {
@@ -368,7 +368,7 @@ const MORE = {
     optTextSize: 'Rozmiar tekstu', sizeS: 'Mały', sizeM: 'Normalny', sizeL: 'Duży',
     optReduceMotion: 'Ogranicz animacje', optReduceMotionHint: 'Wyłącza filmy, miganie i przejścia.',
     loading: 'Inicjalizacja', loadingData: 'Wczytywanie wszczepów…',
-    shareTitle: 'Udostępnij build', shareCopy: 'Kopiuj link', shareDiscord: 'Discord (kopiuj)', shareMore: 'Więcej…', shareText: 'Mój build wszczepów w Cyberpunk 2077',
+    shareTitle: 'Udostępnij build', shareCopy: 'Kopiuj link', shareDiscord: 'Discord', shareMore: 'Więcej…', shareText: 'Mój build wszczepów w Cyberpunk 2077',
     officialPlanner: 'Aby zaplanować atrybuty, umiejętności i atuty, skorzystaj z oficjalnego planera CD PROJEKT RED:', officialPlannerLink: 'Build Planner na cyberpunk.net',
   },
   ru: {
@@ -380,7 +380,7 @@ const MORE = {
     optTextSize: 'Размер текста', sizeS: 'Мелкий', sizeM: 'Обычный', sizeL: 'Крупный',
     optReduceMotion: 'Меньше анимации', optReduceMotionHint: 'Отключает видео, мигание и переходы.',
     loading: 'Инициализация', loadingData: 'Загрузка имплантов…',
-    shareTitle: 'Поделиться сборкой', shareCopy: 'Копировать ссылку', shareDiscord: 'Discord (копировать)', shareMore: 'Ещё…', shareText: 'Моя сборка имплантов в Cyberpunk 2077',
+    shareTitle: 'Поделиться сборкой', shareCopy: 'Копировать ссылку', shareDiscord: 'Discord', shareMore: 'Ещё…', shareText: 'Моя сборка имплантов в Cyberpunk 2077',
     officialPlanner: 'Для атрибутов, навыков и перков используйте официальный планировщик CD PROJEKT RED:', officialPlannerLink: 'Build Planner на cyberpunk.net',
   },
   zh: {
@@ -392,7 +392,7 @@ const MORE = {
     optTextSize: '文字大小', sizeS: '小', sizeM: '正常', sizeL: '大',
     optReduceMotion: '减少动画', optReduceMotionHint: '关闭视频、闪烁和过渡效果。',
     loading: '初始化', loadingData: '正在加载义体…',
-    shareTitle: '分享配置', shareCopy: '复制链接', shareDiscord: 'Discord（复制）', shareMore: '更多…', shareText: '我的《赛博朋克 2077》义体配置',
+    shareTitle: '分享配置', shareCopy: '复制链接', shareDiscord: 'Discord', shareMore: '更多…', shareText: '我的《赛博朋克 2077》义体配置',
     officialPlanner: '规划属性、技能和技能点，请使用 CD PROJEKT RED 官方规划器：', officialPlannerLink: 'cyberpunk.net 上的 Build Planner',
   },
   ja: {
@@ -404,7 +404,7 @@ const MORE = {
     optTextSize: '文字サイズ', sizeS: '小', sizeM: '標準', sizeL: '大',
     optReduceMotion: 'アニメーションを減らす', optReduceMotionHint: '動画、点滅、トランジションをオフにします。',
     loading: '初期化中', loadingData: 'インプラントを読み込み中…',
-    shareTitle: 'ビルドを共有', shareCopy: 'リンクをコピー', shareDiscord: 'Discord（コピー）', shareMore: 'その他…', shareText: '私のサイバーパンク2077 サイバーウェア構成',
+    shareTitle: 'ビルドを共有', shareCopy: 'リンクをコピー', shareDiscord: 'Discord', shareMore: 'その他…', shareText: '私のサイバーパンク2077 サイバーウェア構成',
     officialPlanner: '属性・スキル・パークの計画には CD PROJEKT RED 公式プランナーをどうぞ：', officialPlannerLink: 'cyberpunk.net の Build Planner',
   },
   ko: {
@@ -416,7 +416,7 @@ const MORE = {
     optTextSize: '글자 크기', sizeS: '작게', sizeM: '보통', sizeL: '크게',
     optReduceMotion: '애니메이션 줄이기', optReduceMotionHint: '동영상, 깜빡임, 전환 효과를 끕니다.',
     loading: '초기화 중', loadingData: '임플란트 불러오는 중…',
-    shareTitle: '빌드 공유', shareCopy: '링크 복사', shareDiscord: 'Discord(복사)', shareMore: '더 보기…', shareText: '나의 사이버펑크 2077 사이버웨어 빌드',
+    shareTitle: '빌드 공유', shareCopy: '링크 복사', shareDiscord: 'Discord', shareMore: '더 보기…', shareText: '나의 사이버펑크 2077 사이버웨어 빌드',
     officialPlanner: '특성, 기술, 퍽 계획은 CD PROJEKT RED 공식 플래너를 이용하세요:', officialPlannerLink: 'cyberpunk.net의 Build Planner',
   },
   ar: {
@@ -428,7 +428,7 @@ const MORE = {
     optTextSize: 'حجم النص', sizeS: 'صغير', sizeM: 'عادي', sizeL: 'كبير',
     optReduceMotion: 'تقليل الحركة', optReduceMotionHint: 'يوقف الفيديوهات والوميض والانتقالات.',
     loading: 'التهيئة', loadingData: 'جارٍ تحميل الزرعات…',
-    shareTitle: 'مشاركة البناء', shareCopy: 'نسخ الرابط', shareDiscord: 'Discord (نسخ)', shareMore: 'المزيد…', shareText: 'بنائي للأجهزة السيبرانية في Cyberpunk 2077',
+    shareTitle: 'مشاركة البناء', shareCopy: 'نسخ الرابط', shareDiscord: 'Discord', shareMore: 'المزيد…', shareText: 'بنائي للأجهزة السيبرانية في Cyberpunk 2077',
     officialPlanner: 'لتخطيط السمات والمهارات والميزات، استخدم المخطط الرسمي من CD PROJEKT RED:', officialPlannerLink: 'Build Planner على cyberpunk.net',
   },
 };

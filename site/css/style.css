@@ -327,6 +327,8 @@ dialog.sheet {
   width: min(760px, calc(100vw - 32px)); max-height: calc(100vh - 48px);
 }
 dialog.sheet.wide { width: min(1100px, calc(100vw - 32px)); }
+/* Fiche d'implant : presque toute la largeur de l'écran, pour voir le tableau des paliers en entier */
+#detail.sheet.wide { width: min(1900px, calc(100vw - 32px)); }
 dialog::backdrop { background: rgba(5, 6, 9, .78); }
 .sheet-head { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg2); z-index: 1; }
 .sheet-head h2 { margin: 0; font-size: 18px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); flex: 1; }
@@ -365,12 +367,14 @@ dialog::backdrop { background: rgba(5, 6, 9, .78); }
 .detail-top img { width: 120px; height: 120px; object-fit: contain; background: var(--panel); border: 1px solid var(--line); }
 .detail-top p { margin: 4px 0; color: var(--muted); }
 .tiertable-wrap { overflow-x: auto; }
-table.tiers { border-collapse: collapse; font-size: 13px; min-width: 100%; }
+table.tiers { border-collapse: collapse; font-size: 13px; width: 100%; }
 table.tiers th, table.tiers td { border: 1px solid var(--line); padding: 4px 6px; text-align: right; vertical-align: top; }
-table.tiers th:first-child, table.tiers td:first-child { text-align: left; position: sticky; left: 0; background: var(--bg2); min-width: 140px; }
+table.tiers th:first-child, table.tiers td:first-child { text-align: left; position: sticky; left: 0; background: var(--bg2); min-width: 120px; z-index: 1; }
 table.tiers thead th { color: var(--q, var(--text)); white-space: nowrap; }
 table.tiers td { font-family: var(--mono); color: var(--cyan); }
-table.tiers td.fx { font-family: var(--font); color: var(--text); text-align: left; min-width: 160px; white-space: pre-line; }
+table.tiers td.fx { font-family: var(--font); color: var(--text); text-align: left; min-width: 96px; font-size: 12.5px; line-height: 1.3; white-space: pre-line; }
+table.tiers .mat.short { gap: 4px; justify-content: flex-end; }
+table.tiers .mat.short img { width: 26px; height: 26px; }
 .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
 .compare .panel { padding: 10px; }
 
@@ -768,15 +772,17 @@ dialog.confirm p { margin: 0 0 16px; line-height: 1.5; }
 .confirm-actions .kbd { margin-left: 8px; padding: 1px 6px; border-radius: 10px; background: #5ef5ff; color: #000; font: 700 11px var(--mono); }
 .btn.danger { border-color: #ff5c5c; background: #ff5c5c; color: #1a0003; }
 /* partage */
-dialog.share-box { width: min(460px, calc(100vw - 32px)); padding: 16px 18px; border: 1px solid #ffd04f; background: #0d0f16; color: var(--text); }
+dialog.share-box { width: min(460px, calc(100vw - 32px)); padding: 16px 18px; border: 1px solid var(--red-dim); background: #0d0f16; color: var(--text); }
 dialog.share-box::backdrop { background: rgba(0, 0, 0, .6); }
 .share-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-.share-head h2 { margin: 0; color: #ffd04f; font: 700 18px var(--font); letter-spacing: .08em; text-transform: uppercase; }
+.share-head h2 { margin: 0; color: var(--red); font: 700 18px var(--font); letter-spacing: .08em; text-transform: uppercase; }
 .share-link { display: flex; gap: 8px; margin-bottom: 14px; }
-.share-link input { flex: 1; min-width: 0; }
+.share-link input { flex: 1; min-width: 0; padding: 6px 10px; background: var(--bg); color: var(--cyan); border: 1px solid var(--cyan-dim); font: 13px var(--mono); }
+.share-link input:focus { outline: none; border-color: var(--cyan); }
+.share-link input::selection { background: var(--cyan-dim); color: #fff; }
 .share-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
-.share-net { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1px solid #333; background: transparent; color: var(--text); font: 600 14px var(--font); text-decoration: none; cursor: pointer; }
-.share-net:hover { border-color: #ffd04f; }
+.share-net { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1px solid var(--line); background: transparent; color: var(--text); font: 600 14px var(--font); text-decoration: none; cursor: pointer; }
+.share-net:hover, .share-net:focus-visible { border-color: var(--cyan); color: var(--cyan); outline: none; }
 .share-ico { width: 20px; height: 20px; border-radius: 4px; display: inline-grid; place-items: center; color: #fff; font: 700 12px var(--font); }
 .share-ico.reddit { background: #ff4500; } .share-ico.reddit::before { content: 'r'; }
 .share-ico.x { background: #000; border: 1px solid #555; } .share-ico.x::before { content: 'X'; }

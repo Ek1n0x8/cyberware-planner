@@ -107,9 +107,11 @@ const plain = (str) => String(str).replace(/⟨([^⟩]*)⟩/g, (m, a) => (GAME_K
 // Prix en eddies (avec la remise de réputation) et coût en composants
 const eddies = (n) => `${num(n, 0)} €$`;
 const priceOf = (fam, qi) => tierPrice(state, game, fam.t[qi]);
-function matEl(mat, n) {
+// short : version compacte (tableau des paliers) : quantité + icône, le nom complet en info-bulle
+function matEl(mat, n, short = false) {
   const m = game.materials[mat];
   if (!m) return h('span', { text: `${n} × ${mat}` });
+  if (short && m.icon) return h('span', { class: 'mat short', title: `${num(n, 0)} × ${g(m.n)}` }, `${num(n, 0)} ×`, h('img', { src: `assets/${m.icon}`, alt: g(m.n) }));
   return h('span', { class: 'mat', title: g(m.n) }, m.icon ? h('img', { src: `assets/${m.icon}`, alt: '' }) : null, `${num(n, 0)} × ${g(m.n)}`);
 }
 function matList(totals) {
@@ -843,7 +845,7 @@ function tierTable(fam) {
   rows.push(h('tr', {}, h('td', { text: t('cost') }), tiers.map((x) => h('td', { text: tierCost(state, x) }))));
   rows.push(h('tr', {}, h('td', { text: t('price') }), fam.t.map((x, i) => h('td', { text: x.price ? eddies(priceOf(fam, i)) : fam.free ? t('freeReward') : '—' }))));
   if (fam.t.some((x) => x.up)) rows.push(h('tr', {}, h('td', {}, t('upgradeCost'), h('span', { class: 'hint', text: ` (${t('fromPrev')})` })),
-    fam.t.map((x) => h('td', {}, x.up ? matEl(x.up.mat, x.up.n) : '—'))));
+    fam.t.map((x) => h('td', {}, x.up ? matEl(x.up.mat, x.up.n, true) : '—'))));
   for (const s of statKeys) rows.push(h('tr', {}, h('td', { text: statLabel(s) }), tiers.map((x) => h('td', { text: x.st && x.st[s] !== undefined ? fmtStat(s, x.st[s]) : '—' }))));
   if (tiers.some((x) => x.dps)) rows.push(h('tr', {}, h('td', { text: t('dps') }), tiers.map((x) => h('td', { text: x.dps ? num(x.dps, 1) : '—' }))));
   if (tiers.some((x) => x.capb)) rows.push(h('tr', {}, h('td', { text: t('capGiven') }), tiers.map((x) => h('td', { text: x.capb ? `+${num(x.capb, 0)}` : '—' }))));
@@ -1185,7 +1187,9 @@ function openShareDialog() {
       net('x', 'X', `https://x.com/intent/post?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`),
       net('whatsapp', 'WhatsApp', `https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}`),
       net('facebook', 'Facebook', `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`),
-      h('button', { type: 'button', class: 'share-net', onclick: () => { play('ui_menu_onpress'); copyLink(); } }, h('span', { class: 'share-ico discord', 'aria-hidden': 'true' }), t('shareDiscord')),
+      // Discord n'a pas de lien de partage : le lien du build est copié, puis Discord s'ouvre (appli sur téléphone, sinon le site) pour le coller
+      h('a', { class: 'share-net', href: 'https://discord.com/channels/@me', target: '_blank', rel: 'noopener', onclick: () => { play('ui_menu_onpress'); copyLink(); } },
+        h('span', { class: 'share-ico discord', 'aria-hidden': 'true' }), t('shareDiscord')),
       navigator.share ? h('button', { type: 'button', class: 'share-net', onclick: () => navigator.share({ title: text, url }).catch(() => {}) },
         h('span', { class: 'share-ico more', 'aria-hidden': 'true' }), t('shareMore')) : null));
   play('ui_menu_onpress');
