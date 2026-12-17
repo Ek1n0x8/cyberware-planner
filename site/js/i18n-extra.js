@@ -34,7 +34,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `Elegir un implante · ${a}`, tierTable: 'Estadísticas por nivel', stat: 'Estadística',
     fanNotice: 'Esta es una creación de fans no oficial, no aprobada ni respaldada por CD PROJEKT RED.',
     intro: "Planificador de ciberware gratuito para Cyberpunk 2077 y Phantom Liberty: crea tu build con 122 implantes, compara niveles, calcula la capacidad, el blindaje y el precio, y compártelo con un simple enlace.",
-    pageTitle: "Planificador de ciberware – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: 'Cyberpunk 2077, sus textos, iconos y sonidos © CD PROJEKT RED. Sitio gratuito, sin publicidad.', dataFrom: 'Datos extraídos de los archivos del juego',
   },
   pt: {
@@ -64,7 +64,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `Escolher um implante · ${a}`, tierTable: 'Estatísticas por nível', stat: 'Estatística',
     fanNotice: 'Esta é uma criação de fã não oficial, não aprovada nem endossada pela CD PROJEKT RED.',
     intro: "Planejador de cyberware gratuito para Cyberpunk 2077 e Phantom Liberty: monte sua build com 122 implantes, compare níveis, calcule a capacidade, a armadura e o preço, e compartilhe com um simples link.",
-    pageTitle: "Planejador de cyberware – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: 'Cyberpunk 2077, seus textos, ícones e sons © CD PROJEKT RED. Site gratuito, sem anúncios.', dataFrom: 'Dados extraídos dos arquivos do jogo',
   },
   de: {
@@ -94,7 +94,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `Implantat wählen · ${a}`, tierTable: 'Werte pro Stufe', stat: 'Wert',
     fanNotice: 'Dies ist eine inoffizielle Fan-Kreation, weder genehmigt noch unterstützt von CD PROJEKT RED.',
     intro: "Kostenloser Cyberware-Planer für Cyberpunk 2077 und Phantom Liberty: Stelle deinen Build aus 122 Implantaten zusammen, vergleiche Stufen, berechne Kapazität, Panzerung und Preis und teile ihn mit einem einfachen Link.",
-    pageTitle: "Cyberware-Planer – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: 'Cyberpunk 2077, seine Texte, Symbole und Sounds © CD PROJEKT RED. Kostenlose Seite, ohne Werbung.', dataFrom: 'Daten aus den Spieldateien extrahiert',
   },
   it: {
@@ -124,7 +124,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `Scegli un impianto · ${a}`, tierTable: 'Statistiche per livello', stat: 'Statistica',
     fanNotice: 'Questa è una creazione di fan non ufficiale, non approvata né sostenuta da CD PROJEKT RED.',
     intro: "Pianificatore di cyberware gratuito per Cyberpunk 2077 e Phantom Liberty: crea la tua build con 122 impianti, confronta i livelli, calcola capacità, armatura e prezzo, poi condividila con un semplice link.",
-    pageTitle: "Pianificatore di cyberware – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: 'Cyberpunk 2077, i suoi testi, icone e suoni © CD PROJEKT RED. Sito gratuito, senza pubblicità.', dataFrom: 'Dati estratti dai file del gioco',
   },
   pl: {
@@ -154,7 +154,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `Wybierz wszczep · ${a}`, tierTable: 'Statystyki na poziom', stat: 'Statystyka',
     fanNotice: 'To nieoficjalna twórczość fanowska, niezatwierdzona ani niewspierana przez CD PROJEKT RED.',
     intro: "Darmowy planer cyberwszczepów do Cyberpunk 2077 i Phantom Liberty: stwórz build ze 122 wszczepów, porównuj poziomy, obliczaj pojemność, pancerz i cenę, a potem udostępnij go jednym linkiem.",
-    pageTitle: "Planer cyberwszczepów – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: 'Cyberpunk 2077, jego teksty, ikony i dźwięki © CD PROJEKT RED. Darmowa strona, bez reklam.', dataFrom: 'Dane wyodrębnione z plików gry',
   },
   ru: {
@@ -184,7 +184,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `Выбор импланта · ${a}`, tierTable: 'Характеристики по уровням', stat: 'Характеристика',
     fanNotice: 'Это неофициальное фанатское творение, не одобренное и не поддерживаемое CD PROJEKT RED.',
     intro: "Бесплатный планировщик киберимплантов для Cyberpunk 2077 и Phantom Liberty: соберите билд из 122 имплантов, сравните уровни, рассчитайте ёмкость, броню и цену и поделитесь им одной ссылкой.",
-    pageTitle: "Планировщик киберимплантов – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: 'Cyberpunk 2077, его тексты, значки и звуки © CD PROJEKT RED. Бесплатный сайт без рекламы.', dataFrom: 'Данные извлечены из файлов игры',
   },
   zh: {
@@ -214,7 +214,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `选择义体 · ${a}`, tierTable: '各等级属性', stat: '属性',
     fanNotice: '这是非官方的粉丝作品，未经 CD PROJEKT RED 批准或认可。',
     intro: "免费的《赛博朋克 2077》与《往日之影》义体规划器：从 122 种义体中搭配你的配置，比较等级，计算容量、护甲和价格，并通过一个链接分享。",
-    pageTitle: "义体规划器 – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: '《赛博朋克 2077》及其文本、图标和音效 © CD PROJEKT RED。免费网站，无广告。', dataFrom: '数据提取自游戏文件',
   },
   ja: {
@@ -244,7 +244,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `インプラントを選択 · ${a}`, tierTable: 'ティアごとのステータス', stat: 'ステータス',
     fanNotice: 'これは非公式のファン作品であり、CD PROJEKT REDの承認や支援を受けたものではありません。',
     intro: "『サイバーパンク2077』と『仮初めの自由』に対応した無料のサイバーウェア・プランナー。122種類のインプラントでビルドを作成し、ティアの比較、容量・アーマー・価格の計算、リンクでの共有ができます。",
-    pageTitle: "サイバーウェア・プランナー – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: 'サイバーパンク2077、そのテキスト、アイコン、サウンド © CD PROJEKT RED。無料・広告なしのサイトです。', dataFrom: 'ゲームファイルから抽出したデータ',
   },
   ko: {
@@ -274,7 +274,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `임플란트 선택 · ${a}`, tierTable: '등급별 능력치', stat: '능력치',
     fanNotice: '이 사이트는 CD PROJEKT RED의 승인이나 지원을 받지 않은 비공식 팬 제작물입니다.',
     intro: "사이버펑크 2077과 팬텀 리버티를 위한 무료 사이버웨어 플래너: 임플란트 122종으로 빌드를 구성하고, 등급을 비교하고, 용량·방어력·가격을 계산한 뒤 링크 하나로 공유하세요.",
-    pageTitle: "사이버웨어 플래너 – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: '사이버펑크 2077, 그 텍스트, 아이콘 및 사운드 © CD PROJEKT RED. 무료 사이트, 광고 없음.', dataFrom: '게임 파일에서 추출한 데이터',
   },
   ar: {
@@ -304,7 +304,7 @@ export const EXTRA_STRINGS = {
     pickTitle: (a) => `اختيار زرعة · ${a}`, tierTable: 'الإحصاءات حسب المستوى', stat: 'الإحصاء',
     fanNotice: 'هذا عمل غير رسمي من صنع المعجبين، غير معتمد ولا مدعوم من CD PROJEKT RED.',
     intro: "مخطط مجاني للأجهزة السيبرانية للعبة Cyberpunk 2077 وPhantom Liberty: كوّن بناءك من 122 زرعة، وقارن المستويات، واحسب السعة والدرع والسعر، ثم شاركه برابط واحد.",
-    pageTitle: "مخطط الأجهزة السيبرانية – Cyberpunk 2077",
+    pageTitle: "Cyberware Planner - Cyberpunk 2077",
     credits: 'Cyberpunk 2077 ونصوصها وأيقوناتها وأصواتها © CD PROJEKT RED. موقع مجاني بلا إعلانات.', dataFrom: 'بيانات مستخرجة من ملفات اللعبة',
   },
 };
