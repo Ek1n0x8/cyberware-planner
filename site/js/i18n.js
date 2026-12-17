@@ -3,7 +3,7 @@ import { EXTRA_STRINGS, LANG_NAMES } from './i18n-extra.js';
 
 const STRINGS = {
   fr: {
-    title: 'Planner de cyberware',
+    title: 'Cyberware Planner',
     subtitle: 'Cyberpunk 2077 · v2.5 + Phantom Liberty',
     tabBuild: 'Build', tabCatalog: 'Catalogue', tabAbout: 'À propos',
     character: 'Personnage', level: 'Niveau', techSkill: 'Compétence Tech',

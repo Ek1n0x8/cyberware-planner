@@ -9,7 +9,7 @@ export const LANG_NAMES = {
 export const EXTRA_STRINGS = {
   es: {
     noCapacity: 'Capacidad de ciberware insuficiente', freeReward: 'Gratis (recompensa de misión)',
-    title: 'Planificador de ciberware', tabBuild: 'Build', tabCatalog: 'Catálogo', tabAbout: 'Acerca de', tabOptions: 'Opciones',
+    title: 'Cyberware Planner', tabBuild: 'Build', tabCatalog: 'Catálogo', tabAbout: 'Acerca de', tabOptions: 'Opciones',
     character: 'Personaje', level: 'Nivel', techSkill: 'Habilidad técnica', back: 'Volver', statsEffects: 'Estadísticas y efectos',
     bodyMan: 'V hombre', bodyWoman: 'V mujer', attributes: 'Atributos', perks: 'Ventajas de ciberware', shards: 'Fragmentos de capacidad (bonificación total)',
     maskQuest: 'Misión del 2.º hueco de la cara completada', optLanguage: 'Idioma', optSound: 'Sonido', optSoundFx: 'Sonidos de la interfaz', optVolume: 'Volumen',
@@ -39,7 +39,7 @@ export const EXTRA_STRINGS = {
   },
   pt: {
     noCapacity: 'Capacidade de cyberware insuficiente', freeReward: 'Grátis (recompensa de missão)',
-    title: 'Planejador de cyberware', tabBuild: 'Build', tabCatalog: 'Catálogo', tabAbout: 'Sobre', tabOptions: 'Opções',
+    title: 'Cyberware Planner', tabBuild: 'Build', tabCatalog: 'Catálogo', tabAbout: 'Sobre', tabOptions: 'Opções',
     character: 'Personagem', level: 'Nível', techSkill: 'Habilidade técnica', back: 'Voltar', statsEffects: 'Estatísticas e efeitos',
     bodyMan: 'V homem', bodyWoman: 'V mulher', attributes: 'Atributos', perks: 'Vantagens de cyberware', shards: 'Fragmentos de capacidade (bônus total)',
     maskQuest: 'Missão do 2º espaço do rosto concluída', optLanguage: 'Idioma', optSound: 'Som', optSoundFx: 'Sons da interface', optVolume: 'Volume',
@@ -69,7 +69,7 @@ export const EXTRA_STRINGS = {
   },
   de: {
     noCapacity: 'Nicht genug Cyberware-Kapazität', freeReward: 'Gratis (Auftragsbelohnung)',
-    title: 'Cyberware-Planer', tabBuild: 'Build', tabCatalog: 'Katalog', tabAbout: 'Info', tabOptions: 'Optionen',
+    title: 'Cyberware Planner', tabBuild: 'Build', tabCatalog: 'Katalog', tabAbout: 'Info', tabOptions: 'Optionen',
     character: 'Charakter', level: 'Stufe', techSkill: 'Technik-Fertigkeit', back: 'Zurück', statsEffects: 'Werte & Effekte',
     bodyMan: 'Männlicher V', bodyWoman: 'Weibliche V', attributes: 'Attribute', perks: 'Cyberware-Perks', shards: 'Kapazitäts-Splitter (Gesamtbonus)',
     maskQuest: 'Quest für den 2. Gesichtsslot abgeschlossen', optLanguage: 'Sprache', optSound: 'Ton', optSoundFx: 'Oberflächen-Sounds', optVolume: 'Lautstärke',
@@ -99,7 +99,7 @@ export const EXTRA_STRINGS = {
   },
   it: {
     noCapacity: 'Capacità cyberware insufficiente', freeReward: 'Gratis (ricompensa della missione)',
-    title: 'Pianificatore di cyberware', tabBuild: 'Build', tabCatalog: 'Catalogo', tabAbout: 'Info', tabOptions: 'Opzioni',
+    title: 'Cyberware Planner', tabBuild: 'Build', tabCatalog: 'Catalogo', tabAbout: 'Info', tabOptions: 'Opzioni',
     character: 'Personaggio', level: 'Livello', techSkill: 'Abilità tecnica', back: 'Indietro', statsEffects: 'Statistiche ed effetti',
     bodyMan: 'V uomo', bodyWoman: 'V donna', attributes: 'Attributi', perks: 'Vantaggi cyberware', shards: 'Frammenti di capacità (bonus totale)',
     maskQuest: 'Missione del 2° slot del viso completata', optLanguage: 'Lingua', optSound: 'Audio', optSoundFx: 'Suoni dell’interfaccia', optVolume: 'Volume',
@@ -129,7 +129,7 @@ export const EXTRA_STRINGS = {
   },
   pl: {
     noCapacity: 'Za mała pojemność wszczepów', freeReward: 'Za darmo (nagroda za zlecenie)',
-    title: 'Planer cyberwszczepów', tabBuild: 'Build', tabCatalog: 'Katalog', tabAbout: 'O stronie', tabOptions: 'Opcje',
+    title: 'Cyberware Planner', tabBuild: 'Build', tabCatalog: 'Katalog', tabAbout: 'O stronie', tabOptions: 'Opcje',
     character: 'Postać', level: 'Poziom', techSkill: 'Umiejętność techniczna', back: 'Wróć', statsEffects: 'Statystyki i efekty',
     bodyMan: 'V mężczyzna', bodyWoman: 'V kobieta', attributes: 'Atrybuty', perks: 'Atuty cyberwszczepów', shards: 'Odłamki pojemności (łączny bonus)',
     maskQuest: 'Ukończono zadanie 2. gniazda twarzy', optLanguage: 'Język', optSound: 'Dźwięk', optSoundFx: 'Dźwięki interfejsu', optVolume: 'Głośność',
@@ -159,7 +159,7 @@ export const EXTRA_STRINGS = {
   },
   ru: {
     noCapacity: 'Недостаточно ёмкости киберимплантов', freeReward: 'Бесплатно (награда за задание)',
-    title: 'Планировщик киберимплантов', tabBuild: 'Сборка', tabCatalog: 'Каталог', tabAbout: 'О сайте', tabOptions: 'Настройки',
+    title: 'Cyberware Planner', tabBuild: 'Сборка', tabCatalog: 'Каталог', tabAbout: 'О сайте', tabOptions: 'Настройки',
     character: 'Персонаж', level: 'Уровень', techSkill: 'Навык «Техника»', back: 'Назад', statsEffects: 'Характеристики и эффекты',
     bodyMan: 'Ви (мужчина)', bodyWoman: 'Ви (женщина)', attributes: 'Атрибуты', perks: 'Навыки для имплантов', shards: 'Осколки ёмкости (общий бонус)',
     maskQuest: 'Задание на 2-й слот лица выполнено', optLanguage: 'Язык', optSound: 'Звук', optSoundFx: 'Звуки интерфейса', optVolume: 'Громкость',
@@ -189,7 +189,7 @@ export const EXTRA_STRINGS = {
   },
   zh: {
     noCapacity: '义体容量不足', freeReward: '免费（任务奖励）',
-    title: '义体规划器', tabBuild: '配置', tabCatalog: '目录', tabAbout: '关于', tabOptions: '选项',
+    title: 'Cyberware Planner', tabBuild: '配置', tabCatalog: '目录', tabAbout: '关于', tabOptions: '选项',
     character: '角色', level: '等级', techSkill: '技术技能', back: '返回', statsEffects: '属性与效果',
     bodyMan: '男性 V', bodyWoman: '女性 V', attributes: '属性', perks: '义体相关技能', shards: '容量芯片（总加成）',
     maskQuest: '已完成面部第 2 槽位任务', optLanguage: '语言', optSound: '声音', optSoundFx: '界面音效', optVolume: '音量',
@@ -219,7 +219,7 @@ export const EXTRA_STRINGS = {
   },
   ja: {
     noCapacity: 'サイバーウェア容量が足りません', freeReward: '無料（ジョブ報酬）',
-    title: 'サイバーウェア・プランナー', tabBuild: 'ビルド', tabCatalog: 'カタログ', tabAbout: 'このサイトについて', tabOptions: 'オプション',
+    title: 'Cyberware Planner', tabBuild: 'ビルド', tabCatalog: 'カタログ', tabAbout: 'このサイトについて', tabOptions: 'オプション',
     character: 'キャラクター', level: 'レベル', techSkill: 'テックスキル', back: '戻る', statsEffects: 'ステータスと効果',
     bodyMan: '男性V', bodyWoman: '女性V', attributes: '能力値', perks: 'サイバーウェア関連のパーク', shards: '容量シャード（合計ボーナス）',
     maskQuest: '顔の第2スロットのクエスト完了', optLanguage: '言語', optSound: 'サウンド', optSoundFx: 'インターフェース音', optVolume: '音量',
@@ -249,7 +249,7 @@ export const EXTRA_STRINGS = {
   },
   ko: {
     noCapacity: '사이버웨어 용량 부족', freeReward: '무료 (임무 보상)',
-    title: '사이버웨어 플래너', tabBuild: '빌드', tabCatalog: '카탈로그', tabAbout: '정보', tabOptions: '옵션',
+    title: 'Cyberware Planner', tabBuild: '빌드', tabCatalog: '카탈로그', tabAbout: '정보', tabOptions: '옵션',
     character: '캐릭터', level: '레벨', techSkill: '기술 스킬', back: '뒤로', statsEffects: '능력치 및 효과',
     bodyMan: '남성 V', bodyWoman: '여성 V', attributes: '속성', perks: '사이버웨어 관련 특성', shards: '용량 샤드(총 보너스)',
     maskQuest: '얼굴 2번째 슬롯 퀘스트 완료', optLanguage: '언어', optSound: '사운드', optSoundFx: '인터페이스 효과음', optVolume: '음량',
@@ -279,7 +279,7 @@ export const EXTRA_STRINGS = {
   },
   ar: {
     noCapacity: 'سعة السايبروير غير كافية', freeReward: 'مجاني (مكافأة مهمة)',
-    title: 'مخطط الأجهزة السيبرانية', tabBuild: 'البناء', tabCatalog: 'الكتالوج', tabAbout: 'حول', tabOptions: 'الخيارات',
+    title: 'Cyberware Planner', tabBuild: 'البناء', tabCatalog: 'الكتالوج', tabAbout: 'حول', tabOptions: 'الخيارات',
     character: 'الشخصية', level: 'المستوى', techSkill: 'المهارة التقنية', back: 'رجوع', statsEffects: 'الإحصاءات والتأثيرات',
     bodyMan: 'V ذكر', bodyWoman: 'V أنثى', attributes: 'السمات', perks: 'مزايا الأجهزة السيبرانية', shards: 'شظايا السعة (المكافأة الإجمالية)',
     maskQuest: 'اكتملت مهمة الفتحة الثانية للوجه', optLanguage: 'اللغة', optSound: 'الصوت', optSoundFx: 'أصوات الواجهة', optVolume: 'مستوى الصوت',
