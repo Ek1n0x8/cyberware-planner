@@ -1174,8 +1174,13 @@ function openShareDialog() {
   const dlg = $('#share');
   const url = location.href;
   const text = t('shareText');
-  const net = (icon, label, href) => h('a', { class: 'share-net', href, target: '_blank', rel: 'noopener', onclick: () => play('ui_menu_onpress') },
-    h('span', { class: `share-ico ${icon}`, 'aria-hidden': 'true' }), label);
+  // Logo du réseau (assets/share/<nom>.png) ; WhatsApp et « Autres » : pastille dessinée en CSS
+  const logo = (icon) => (['reddit', 'x', 'facebook', 'discord', 'instagram', 'snapchat'].includes(icon)
+    ? h('img', { class: `share-ico logo ${icon}`, src: `assets/share/${icon}.png`, alt: '' })
+    : h('span', { class: `share-ico ${icon}`, 'aria-hidden': 'true' }));
+  // copy : réseau sans lien de partage → le lien du build est copié, puis le réseau s'ouvre pour le coller
+  const net = (icon, label, href, copy = false) => h('a', { class: 'share-net', href, target: '_blank', rel: 'noopener',
+    onclick: () => { play('ui_menu_onpress'); if (copy) copyLink(); } }, logo(icon), label);
   fill(dlg,
     h('div', { class: 'share-head' }, h('h2', { text: t('shareTitle') }),
       h('button', { type: 'button', class: 'drawer-close', text: '✕', 'aria-label': t('close'), onclick: () => dlg.close() })),
@@ -1187,9 +1192,9 @@ function openShareDialog() {
       net('x', 'X', `https://x.com/intent/post?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`),
       net('whatsapp', 'WhatsApp', `https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}`),
       net('facebook', 'Facebook', `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`),
-      // Discord n'a pas de lien de partage : le lien du build est copié, puis Discord s'ouvre (appli sur téléphone, sinon le site) pour le coller
-      h('a', { class: 'share-net', href: 'https://discord.com/channels/@me', target: '_blank', rel: 'noopener', onclick: () => { play('ui_menu_onpress'); copyLink(); } },
-        h('span', { class: 'share-ico discord', 'aria-hidden': 'true' }), t('shareDiscord')),
+      net('snapchat', 'Snapchat', `https://www.snapchat.com/share?link=${encodeURIComponent(url)}`),
+      net('discord', t('shareDiscord'), 'https://discord.com/channels/@me', true),
+      net('instagram', 'Instagram', 'https://www.instagram.com/direct/inbox/', true),
       navigator.share ? h('button', { type: 'button', class: 'share-net', onclick: () => navigator.share({ title: text, url }).catch(() => {}) },
         h('span', { class: 'share-ico more', 'aria-hidden': 'true' }), t('shareMore')) : null));
   play('ui_menu_onpress');

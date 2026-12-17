@@ -790,6 +790,9 @@ dialog.share-box::backdrop { background: rgba(0, 0, 0, .6); }
 .share-ico.facebook { background: #1877f2; } .share-ico.facebook::before { content: 'f'; }
 .share-ico.discord { background: #5865f2; } .share-ico.discord::before { content: 'D'; }
 .share-ico.more { background: #444; } .share-ico.more::before { content: '…'; }
+.share-ico.logo { display: block; flex: none; object-fit: cover; border-radius: 22%; }
+.share-ico.logo.facebook { border-radius: 50%; }
+.share-ico.logo.x { border: 1px solid #444; }
 /* G · catalogue : tri, étiquettes des filtres actifs */
 .filters .sort { display: inline-flex; align-items: center; gap: 6px; }
 #catalog-count { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
