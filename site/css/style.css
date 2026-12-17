@@ -236,7 +236,7 @@ body:has(#view-build:not([hidden])) main { max-width: none; padding: 0; }
 .tomax > span:first-child { color: var(--muted); width: 100%; }
 table.tiers td .mat { font-size: 12px; white-space: normal; }
 .check { display: flex; gap: 8px; align-items: flex-start; margin: 6px 0; cursor: pointer; font-size: 14px; }
-.check input { accent-color: var(--cyan); margin-top: 3px; }
+.check input { margin-top: 2px; }
 .perk { display: grid; grid-template-columns: 36px 1fr; gap: 8px; align-items: center; margin-bottom: 8px; }
 .perk img { width: 36px; height: 36px; object-fit: contain; filter: drop-shadow(0 0 2px var(--cyan-dim)); }
 .perk .name { font-weight: 700; font-size: 14px; line-height: 1.1; }
@@ -913,3 +913,31 @@ input[type="number"]::-webkit-outer-spin-button, input[type="number"]::-webkit-i
   .rd-hint .key, .btn .kbd { display: none; }
 }
 button, a, [role="button"], .rd-slot, .rd-item, .slot, .card { touch-action: manipulation; }
+
+/* Barres de défilement aux couleurs du site (au lieu de celles de Windows) */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: var(--bg2); }
+::-webkit-scrollbar-thumb { background: var(--red-dim); border: 2px solid var(--bg2); }
+::-webkit-scrollbar-thumb:hover { background: var(--red); }
+::-webkit-scrollbar-button { display: none; }
+@supports not selector(::-webkit-scrollbar) {
+  html, .sheet, .sheet * { scrollbar-width: thin; scrollbar-color: var(--red-dim) var(--bg2); }
+}
+
+/* Cases à cocher aux couleurs du site */
+input[type="checkbox"] {
+  -webkit-appearance: none; appearance: none; flex: none; width: 16px; height: 16px; margin: 2px 0 0; padding: 0;
+  display: inline-grid; place-content: center; cursor: pointer;
+  background: var(--bg); border: 1px solid var(--cyan-dim);
+  transition: border-color .12s, box-shadow .12s;
+}
+input[type="checkbox"]::before {
+  content: ''; width: 8px; height: 8px; background: var(--cyan);
+  clip-path: polygon(0 0, 100% 0, 100% 65%, 65% 100%, 0 100%); transform: scale(0); transition: transform .12s;
+}
+input[type="checkbox"]:hover { border-color: var(--cyan); }
+input[type="checkbox"]:checked { border-color: var(--cyan); box-shadow: 0 0 6px rgba(94, 246, 255, .35); }
+input[type="checkbox"]:checked::before { transform: scale(1); }
+input[type="checkbox"]:focus-visible { outline: 1px solid var(--cyan); outline-offset: 2px; }
+input[type="checkbox"]:disabled { opacity: .4; cursor: default; }
+.reduce-motion input[type="checkbox"], .reduce-motion input[type="checkbox"]::before { transition: none; }
